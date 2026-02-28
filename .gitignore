@@ -1,0 +1,21 @@
+# 编译输出
+obj/
+*.o
+*.elf
+*.bin
+*.iso
+
+# 系统文件
+.DS_Store
+*.swp
+*.swo
+*~
+
+# IDE 文件
+.vscode/
+.idea/
+*.sublime-*
+
+# 临时文件
+*.tmp
+*.log
